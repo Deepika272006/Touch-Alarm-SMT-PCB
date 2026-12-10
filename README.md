@@ -34,7 +34,10 @@ The academic documentation covers solder-paste printing, component placement, re
 The documentation distinguishes design stages from manufacturing and inspection results. Quantitative inspection measurements and final functional validation are not established by this README.
 
 ## Repository status
-Original PCB files, schematics, BOM, layer views and 3D representations are pending upload and review.
+Native KiCad project, schematic, PCB, BOM and Gerbers are uploaded. The available layout uses front-copper routing in a two-copper-layer configuration. A separate double-layer routed source is not verified. Preview images remain pending.
+
+- [Project file guide](Documentation/Project-Files.md)
+- [PCB implementation comparison](Documentation/PCB-Comparison.md)
 
 ## Author
 Deepika Suravarapu — B.Tech Electronics and Communication Engineering.
