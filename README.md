@@ -13,9 +13,24 @@ indication, implemented using two PCB routing approaches.
 
 ## Circuit Architecture
 
-Touch Input -> NE555 Timer -> Transistor Driver -> Buzzer
+```mermaid
+flowchart TD
+    A[Touch Input] -->|Trigger Signal| B[NE555 Timer]
+    B -->|Output Signal| C[Transistor Driver]
+    B --> D[LED Indicator]
+    C --> E[Buzzer]
 
-NE555 Output -> LED Indicator
+    style A fill:#475569,color:#fff,stroke:#334155
+    style B fill:#2563eb,color:#fff,stroke:#1d4ed8
+    style C fill:#0d9488,color:#fff,stroke:#0f766e
+    style D fill:#d97706,color:#fff,stroke:#b45309
+    style E fill:#0d9488,color:#fff,stroke:#0f766e
+```
+
+The touch input triggers the NE555 timer. The timer output
+controls the transistor-driven buzzer and LED indicator,
+providing audible and visual alarm indications.
+
 
 ## PCB Design Comparison
 
