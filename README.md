@@ -1,43 +1,110 @@
-# Touch Alarm with LED Indication — SMT PCB Design
+# Touch Alarm - Single and Double Layer SMT PCB Design
 
-Academic project — SASTRA Deemed to be University, EEE330 SMT Assembly Line, November 2026.
+## Project Overview
 
-## Overview
-An NE555-based touch-triggered alarm design with audible buzzer and visual LED indication, developed in single-layer and double-layer PCB variants.
-
-## Circuit architecture
-```mermaid
-flowchart LR
- A[Touch input] --> B[NE555 timing stage]
- B --> C[Transistor driver]
- C --> D[Buzzer]
- B --> E[LED indication]
-```
-
-## Main components
-| Component | Function |
-| --- | --- |
-| NE555PWR | Timing and trigger response |
-| BC817-40 | NPN switching stage |
-| LED | Visual indication |
-| Buzzer | Audible indication |
-| RC network | Timing and bias |
-| Seven test points | Electrical access for debugging |
-
-## PCB design comparison
-Both single-layer and double-layer implementations are documented. The project explores component placement, routing, footprint selection and manufacturing-file preparation using KiCad.
-
-## SMT engineering
-The academic documentation covers solder-paste printing, component placement, reflow, SPI, AOI and design-for-manufacture, assembly and test considerations.
-
-## Validation and limitations
-The documentation distinguishes design stages from manufacturing and inspection results. Quantitative inspection measurements and final functional validation are not established by this README.
-
-## Repository status
-Native KiCad project, schematic, PCB, BOM and Gerbers are uploaded. The available layout uses front-copper routing in a two-copper-layer configuration. A separate double-layer routed source is not verified. Preview images remain pending.
-
-- [Project file guide](Documentation/Project-Files.md)
-- [PCB implementation comparison](Documentation/PCB-Comparison.md)
+An NE555-based touch alarm circuit with buzzer and LED
+indication, implemented using two PCB routing approaches.
 
 ## Author
-Deepika Suravarapu — B.Tech Electronics and Communication Engineering.
+
+- Deepika Suravarapu
+- SASTRA Deemed to be University
+- Electronics and Communication Engineering
+- EEE330 - SMT Assembly Line
+
+## Circuit Architecture
+
+Touch Input -> NE555 Timer -> Transistor Driver -> Buzzer
+
+NE555 Output -> LED Indicator
+
+## PCB Design Comparison
+
+| Parameter | Single Layer | Double Layer |
+|---|---:|---:|
+| Front copper segments | 116 | 55 |
+| Back copper segments | 0 | 44 |
+| Total track segments | 116 | 99 |
+| Vias | 0 | 13 |
+
+The single-layer design uses front-copper routing only,
+with two copper layers configured in KiCad.
+
+The double-layer design uses both copper layers.
+
+## Single-Layer PCB
+
+- [Design Files](Single-Layer/Design/)
+- [Gerber Files](Single-Layer/Gerber/)
+- [Bill of Materials](Single-Layer/BOM/)
+
+## Double-Layer PCB
+
+- [Design Files](Double-Layer/Design/)
+- [Gerber Files](Double-Layer/Gerber/)
+- [Bill of Materials](Double-Layer/BOM/)
+
+
+## PCB Design Gallery
+
+
+### 3D Top Views
+
+| Single Layer | Double Layer |
+|---|---|
+| ![Top](Single-Layer/Images/3D-Top.png) | ![Top](Double-Layer/Images/3D-Top.png) |
+
+### 3D Bottom Views
+
+| Single Layer | Double Layer |
+|---|---|
+| ![Bottom](Single-Layer/Images/3D-Bottom.png) | ![Bottom](Double-Layer/Images/3D-Bottom.png) |
+
+### Front Copper Routing
+
+| Single Layer | Double Layer |
+|---|---|
+| ![Front](Single-Layer/Images/PCB-Front.svg) | ![Front](Double-Layer/Images/PCB-Front.svg) |
+
+### Back Copper Routing
+
+| Single Layer | Double Layer |
+|---|---|
+| ![Back](Single-Layer/Images/PCB-Back.svg) | ![Back](Double-Layer/Images/PCB-Back.svg) |
+
+### Circuit Schematics
+
+- [Single-Layer Schematic](Single-Layer/Images/Schematic.svg)
+- [Double-Layer Schematic](Double-Layer/Images/Schematic.svg)
+
+## Engineering Skills
+
+- Schematic capture
+- PCB layout and routing
+- SMT component selection
+- Footprint assignment
+- Via placement
+- Gerber and drill file generation
+- DFM, DFA and DFT
+- SMT assembly and inspection planning
+
+## Software
+
+KiCad 9.0
+
+## Technical Documentation
+
+- [Project File Guide](Documentation/Project-Files.md)
+- [PCB Comparison](Documentation/PCB-Comparison.md)
+- [Circuit Working](Documentation/Circuit-Working.md)
+- [SMT Assembly Process](Documentation/SMT-Assembly-Process.md)
+- [DFM DFA DFT](Documentation/DFM-DFA-DFT.md)
+
+## Validation and Limitations
+
+Routing statistics were verified from the native PCB files.
+Electrical qualification requires separate verification.
+
+BOM files and KiCad-generated design previews are available for both variants.
+
+Custom footprint libraries and associated 3D models may be required for full reproducibility.

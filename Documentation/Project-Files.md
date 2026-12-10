@@ -1,12 +1,24 @@
-# Project file guide
+# Project File Guide
 
-- [KiCad project](../Touch%20Alarm.kicad_pro)
-- [Schematic](../Touch%20Alarm.kicad_sch)
-- [PCB layout](../Touch%20Alarm.kicad_pcb)
-- [Bill of materials](../Touch%20Alarm.csv)
-- [Front copper](../Touch%20Alarm-F_Cu.gbr)
-- [Back copper](../Touch%20Alarm-B_Cu.gbr)
-- [Board outline](../Touch%20Alarm-Edge_Cuts.gbr)
-- [Drill file](../Touch%20Alarm.drl)
+## Single-Layer
 
-Open the project with KiCad 9. Custom footprint libraries may be required for editing or updating footprints. Manufacturing files are archived outputs, not a new fabrication release.
+- [Design Files](../Single-Layer/Design/)
+- [Gerber and Drill Files](../Single-Layer/Gerber/)
+- [Bill of Materials](../Single-Layer/BOM/)
+
+## Double-Layer
+
+- [Design Files](../Double-Layer/Design/)
+- [Gerber and Drill Files](../Double-Layer/Gerber/)
+
+## Opening the Projects
+
+1. Install KiCad 9.
+2. Open the corresponding Design directory.
+3. Open the .kicad_pro project file.
+4. Open the schematic or PCB editor.
+
+Custom footprint libraries may be required for editing.
+
+Manufacturing outputs are archived project files and
+should be reviewed before fabrication.
