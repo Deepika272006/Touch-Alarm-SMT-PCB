@@ -10,7 +10,6 @@ indication, implemented using two PCB routing approaches.
 - Deepika Suravarapu
 - SASTRA Deemed to be University
 - Electronics and Communication Engineering
-- EEE330 - SMT Assembly Line
 
 ## Circuit Architecture
 
